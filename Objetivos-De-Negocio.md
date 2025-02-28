@@ -1,9 +1,8 @@
 Mejorar la Satisfacción del Paciente
-
 Facilitar la programación de citas en línea, permitiendo a los pacientes elegir horarios que se adapten a sus necesidades.
 Enviar recordatorios automáticos a los pacientes para reducir el número de ausencias y mejorar la experiencia general.
-Optimizar la Eficiencia Operativa
 
+Optimizar la Eficiencia Operativa
 Automatizar la gestión de citas, lo que permite al personal administrativo dedicar más tiempo a otras tareas críticas.
 Integrar el sistema con otras herramientas de gestión, como la facturación y el almacenamiento de registros médicos, para un flujo de trabajo más fluido.
 Reducir las Ausencias a Citas
