@@ -158,8 +158,7 @@
 | **RESPUESTA** | **MEDIDA DE RESPUESTA** |
 | Los datos deben ser intercambiables en formatos estándar (como JSON o XML) para facilitar la interoperabilidad. | El **100% de los datos intercambiados** deben cumplir con los formatos **JSON o XML**, asegurando compatibilidad con sistemas de terceros sin necesidad de conversión manual. |
 
-
-### Escalabilidad Horizontal  
+  
 | ID  | RNF021 | LATENCIA | escalabilidad | VERSION | 1.0 |
 |-----|----|---------|-----------|---------|-----|
 | **FUENTE** | **ESTÍMULO** | **ARTEFACTO** | **AMBIENTE** |
