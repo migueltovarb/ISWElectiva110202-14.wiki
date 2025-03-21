@@ -70,7 +70,7 @@
 | El sistema debe implementar controles de acceso estrictos para garantizar que los usuarios solo accedan a la información y funcionalidades que les corresponden. | El **100% de los accesos** a datos sensibles deben estar restringidos por roles y permisos, con un tiempo de verificación de acceso **inferior a 2 segundos**. |
 
 
-| ID  | RNF010 | LATENCIA | N/A | Mantenibilidad | 1.0 |
+| ID  | RNF010 | LATENCIA | Mantenibilidad | Mantenibilidad | 1.0 |
 |-----|----|---------|-----------|---------|-----|
 | **FUENTE** | **ESTÍMULO** | **ARTEFACTO** | **AMBIENTE** |
 | Desarrollador | Revisión o modificación del código | Código del sistema | Desarrollo y mantenimiento |
@@ -94,7 +94,7 @@
 | Deben implementarse pruebas automatizadas para asegurar que las funcionalidades existentes no se vean afectadas por cambios futuros. | Se debe mantener una cobertura de pruebas automatizadas del **85%** en código crítico y garantizar que al menos el **95% de las pruebas regresen resultados exitosos** en cada ejecución. |
 
 
-| ID  | RNF013 | LATENCIA | N/A | Portabilidad | 1.0 |
+| ID  | RNF013 | LATENCIA | Portabilidad | VERSION | 1.0 |
 |-----|----|---------|-----------|---------|-----|
 | **FUENTE** | **ESTÍMULO** | **ARTEFACTO** | **AMBIENTE** |
 | Usuario | Acceso a la plataforma desde diferentes navegadores | Sistema | Diferentes navegadores web |
