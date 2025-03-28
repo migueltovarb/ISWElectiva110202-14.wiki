@@ -1,7 +1,7 @@
-*VISTA DE CONTEXTO*
+/*VISTA DE CONTEXTO*/
 ![VISTA DE CONTEXTO](https://github.com/user-attachments/assets/6b1f3ab8-b2f1-4b7d-b1e7-7d5cfd7fdd9c)
 
-*VISTA DE DESARROLLO*
+//*VISTA DE DESARROLLO*//
 ![VISTA DE DESARROLLO](https://github.com/user-attachments/assets/ecef4959-8a78-4c34-a44f-1983cc2a7ec9)
 
 *VISTA DE DESPLIEGUE*
