@@ -31,13 +31,6 @@
 | El sistema debe ser capaz de manejar múltiples usuarios concurrentes sin afectar el rendimiento. | El sistema debe soportar al menos **100 usuarios concurrentes** manteniendo un tiempo de respuesta **inferior a 3 segundos** en el **95% de los casos**. |
 
  
-| ID  | RNF007 | LATENCIA | Seguridad | VERSION | 1.0 |
-|-----|----|---------|-----------|---------|-----|
-| **FUENTE** | **ESTÍMULO** | **ARTEFACTO** | **AMBIENTE** |
-| Usuario | Intento de inicio de sesión | Sistema | Operación normal |
-| **RESPUESTA** | **MEDIDA DE RESPUESTA** |
-| El sistema debe garantizar una autenticación segura para proteger las cuentas de los usuarios. | La autenticación multifactor debe activarse en **100% de las cuentas administrativas** y ser opcional para usuarios regulares. El proceso de autenticación no debe superar los **5 segundos** en condiciones normales. |
-
 
 | ID  | RNF008 | LATENCIA | Seguridad | VERSION | 1.0 |
 |-----|----|---------|-----------|---------|-----|
