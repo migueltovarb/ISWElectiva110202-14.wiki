@@ -75,12 +75,3 @@
 | Los datos deben ser intercambiables en formatos estándar (como JSON o XML) para facilitar la interoperabilidad. | El **100% de los datos intercambiados** deben cumplir con los formatos **JSON o XML**, asegurando compatibilidad con sistemas de terceros sin necesidad de conversión manual. |
 
 
-  
-| ID  | RNF021 | LATENCIA | escalabilidad | VERSION | 1.0 |
-|-----|----|---------|-----------|---------|-----|
-| **FUENTE** | **ESTÍMULO** | **ARTEFACTO** | **AMBIENTE** |
-| Administrador del sistema | Aumento en el número de usuarios y citas | Infraestructura del sistema | Servidores distribuidos en la nube o on-premise |
-| **RESPUESTA** | **MEDIDA DE RESPUESTA** |
-| El sistema debe permitir la adición de más servidores para manejar un mayor volumen de usuarios y citas. | Debe ser posible aumentar la capacidad con **mínimo un 90% de eficiencia en la distribución de carga** y garantizar **cero interrupciones** en la disponibilidad del servicio durante la expansión. |
-
-
