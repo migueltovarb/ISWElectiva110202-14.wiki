@@ -6,13 +6,6 @@
 | La interfaz debe ser intuitiva, permitiendo a pacientes, médicos y administradores navegar fácilmente sin necesidad de capacitación extensa. | Los usuarios deben poder completar las tareas principales en un máximo de **3 clics o 5 segundos** y comprender las opciones sin necesidad de asistencia externa en al menos el **90% de los casos**. |
 
 
-| ID  | RNF002 | LATENCIA | Usabilidad | VERSION | 1.0 |
-|-----|---|---------|-----------|---------|-----|
-| **FUENTE** | **ESTÍMULO** | **ARTEFACTO** | **AMBIENTE** |
-| Usuario con discapacidad | Intento de interactuar con el sistema | Sistema | Operación normal |
-| **RESPUESTA** | **MEDIDA DE RESPUESTA** |
-| El sistema debe ser accesible para personas con discapacidades, cumpliendo con las pautas de accesibilidad web (WCAG). | El sistema debe cumplir con el nivel **AA de WCAG 2.1** y permitir que al menos el **95% de las funciones** sean accesibles mediante **teclado y lector de pantalla**. |
-
 
 | ID  | RNF003 | LATENCIA | Usabilidad | VERSION | 1.0 |
 |-----|---|---------|-----------|---------|-----|
