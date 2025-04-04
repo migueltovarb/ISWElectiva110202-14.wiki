@@ -7,14 +7,6 @@
 
 
 
-| ID  | RNF003 | LATENCIA | Usabilidad | VERSION | 1.0 |
-|-----|---|---------|-----------|---------|-----|
-| **FUENTE** | **ESTÍMULO** | **ARTEFACTO** | **AMBIENTE** |
-| Usuario/Administrador | Necesidad de consultar instrucciones | Sistema | Operación normal |
-| **RESPUESTA** | **MEDIDA DE RESPUESTA** |
-| El sistema debe contar con documentación clara y completa para facilitar el uso a pacientes, médicos y administradores. | El **90% de los usuarios** debe poder resolver dudas básicas en menos de **2 minutos** consultando la documentación sin necesidad de soporte adicional. |
-
-
 | ID  | RNF004 | LATENCIA | Rendimiento | VERSION | 1.0 |
 |-----|---|---------|-----------|---------|-----|
 | **FUENTE** | **ESTÍMULO** | **ARTEFACTO** | **AMBIENTE** |
