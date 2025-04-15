@@ -1,4 +1,4 @@
-*VISTA DE CONTEXTO*
+/*VISTA DE CONTEXTO*/
 ![VISTA DE CONTEXTO](https://github.com/user-attachments/assets/6b1f3ab8-b2f1-4b7d-b1e7-7d5cfd7fdd9c)
 
 *VISTA DE DESARROLLO*
