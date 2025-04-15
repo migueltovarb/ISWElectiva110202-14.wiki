@@ -7,15 +7,15 @@
 
 
 
-| ID  | RNF004 | LATENCIA | Rendimiento | VERSION | 1.0 |
+| ID  | RNF002 | LATENCIA | Rendimiento | VERSION | 1.0 |
 |-----|---|---------|-----------|---------|-----|
 | **FUENTE** | **ESTÍMULO** | **ARTEFACTO** | **AMBIENTE** |
 | Usuario | Solicitud de acción en el sistema | Sistema | Operación normal |
 | **RESPUESTA** | **MEDIDA DE RESPUESTA** |
-| El sistema debe responder a las solicitudes de los usuarios en un tiempo óptimo para garantizar una experiencia fluida. | El sistema debe procesar y responder a cada solicitud en **menos de 2 segundos** en condiciones normales de carga. |
+| El sistema debe responder a las solicitudes de los usuarios en un tiempo óptimo para garantizar una experiencia fluida. | El sistema debe procesar y responder a cada solicitud en **menos de 3 segundos** en condiciones normales de carga. |
 
 
-| ID  | RNF005 | LATENCIA | Rendimiento | VERSION | 1.0 |
+| ID  | RNF003 | LATENCIA | Rendimiento | VERSION | 1.0 |
 |-----|---|---------|-----------|---------|-----|
 | **FUENTE** | **ESTÍMULO** | **ARTEFACTO** | **AMBIENTE** |
 | Sistema | Aumento en el número de usuarios y citas médicas | Sistema | Crecimiento progresivo |
@@ -23,7 +23,7 @@
 | El sistema debe escalar eficientemente para manejar un mayor volumen de usuarios y citas sin afectar el rendimiento. | El sistema debe ser capaz de manejar un **incremento del 100% en la cantidad de usuarios y citas** sin degradar el rendimiento en más de un **10%**. |
 
 
-| ID  | RNF006 | LATENCIA | Rendimiento | VERSION | 1.0 |
+| ID  | RNF004 | LATENCIA | Rendimiento | VERSION | 1.0 |
 |-----|---|---------|-----------|---------|-----|
 | **FUENTE** | **ESTÍMULO** | **ARTEFACTO** | **AMBIENTE** |
 | Múltiples usuarios | Acceso simultáneo al sistema | Sistema | Operación con alta concurrencia |
@@ -32,7 +32,7 @@
 
 
 
-| ID  | RNF009 | LATENCIA | Seguridad | VERSION | 1.0 |
+| ID  | RNF005 | LATENCIA | Seguridad | VERSION | 1.0 |
 |-----|----|---------|-----------|---------|-----|
 | **FUENTE** | **ESTÍMULO** | **ARTEFACTO** | **AMBIENTE** |
 | Usuario | Intento de acceder a información restringida | Sistema | Operación normal |
@@ -41,7 +41,7 @@
 
 
 
-| ID  | RNF013 | LATENCIA | Portabilidad | VERSION | 1.0 |
+| ID  | RNF006 | LATENCIA | Portabilidad | VERSION | 1.0 |
 |-----|----|---------|-----------|---------|-----|
 | **FUENTE** | **ESTÍMULO** | **ARTEFACTO** | **AMBIENTE** |
 | Usuario | Acceso a la plataforma desde diferentes navegadores | Sistema | Diferentes navegadores web |
@@ -50,7 +50,7 @@
 
 
 
-| ID  | RNF016 | LATENCIA | confiabilidad | VERSION | 1.0 |
+| ID  | RNF007 | LATENCIA | confiabilidad | VERSION | 1.0 |
 |-----|----|---------|-----------|---------|-----|
 | **FUENTE** | **ESTÍMULO** | **ARTEFACTO** | **AMBIENTE** |
 | Usuario | Intento de acceso al sistema en cualquier momento | Sistema | Operación 24/7 |
@@ -59,7 +59,7 @@
 
 
   
-| ID  | RNF020 | LATENCIA | interoperabilidad | VERSION | 1.0 |
+| ID  | RNF008 | LATENCIA | interoperabilidad | VERSION | 1.0 |
 |-----|----|---------|-----------|---------|-----|
 | **FUENTE** | **ESTÍMULO** | **ARTEFACTO** | **AMBIENTE** |
 | Sistema externo | Solicitud de intercambio de datos | Formato de datos del sistema | Interoperabilidad con otros sistemas |
