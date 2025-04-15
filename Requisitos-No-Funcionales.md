@@ -50,14 +50,6 @@
 
 
 
-| ID  | RNF015 | LATENCIA | Portabilidad | VERSION | 1.0 |
-|-----|----|---------|-----------|---------|-----|
-| **FUENTE** | **ESTÍMULO** | **ARTEFACTO** | **AMBIENTE** |
-| Usuario | Acceso al sistema desde un dispositivo móvil o tableta | Interfaz gráfica | Diferentes tamaños de pantalla |
-| **RESPUESTA** | **MEDIDA DE RESPUESTA** |
-| La interfaz debe ser responsiva y funcionar correctamente en dispositivos móviles y tabletas. | El sistema debe ajustarse correctamente a pantallas de **4 a 12 pulgadas**, con un **95% de conformidad** en pruebas de responsividad. |
-
-
 | ID  | RNF016 | LATENCIA | confiabilidad | VERSION | 1.0 |
 |-----|----|---------|-----------|---------|-----|
 | **FUENTE** | **ESTÍMULO** | **ARTEFACTO** | **AMBIENTE** |
