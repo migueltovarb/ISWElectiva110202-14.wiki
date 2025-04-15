@@ -50,7 +50,7 @@
 
 
 
-| ID  | RNF007 | LATENCIA | confiabilidad | VERSION | 1.0 |
+| ID  | RNF007 | LATENCIA | Fiabilidad | VERSION | 1.0 |
 |-----|----|---------|-----------|---------|-----|
 | **FUENTE** | **ESTÍMULO** | **ARTEFACTO** | **AMBIENTE** |
 | Usuario | Intento de acceso al sistema en cualquier momento | Sistema | Operación 24/7 |
