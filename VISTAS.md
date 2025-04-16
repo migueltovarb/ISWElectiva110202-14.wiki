@@ -4,11 +4,11 @@
 # _**Vista de desarrollo**_
 ![Vista de desarrollo](https://github.com/user-attachments/assets/8d42734f-fa4e-4fc5-94d0-36f90f2956e8)
 
-# _**VISTA DE DESPLIEGUE**_
+# _**Vista de despliegue**_
 ![VISTA DE DESPLIEGUE](https://github.com/user-attachments/assets/7379e94b-383b-4f1f-8ae3-7224e288d4f0)
 
-# _**VISTA DE INFORMACION**_
+# _**Vista de información**_
 ![VISTA DE INFORMACION](https://github.com/user-attachments/assets/feb1b3b7-b607-4ac8-9ab8-d51181f13db3)
 
-# _**VISTA DE FUNCIONAL**_
+# _**Vista funcional**_
 ![VISTA FUNCIONAL](https://github.com/user-attachments/assets/e33d60dd-d339-4846-84a7-de07e7aa1a39)
