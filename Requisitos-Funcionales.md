@@ -1,6 +1,6 @@
 | ID |NOMBRE|
 |----|------|
-|HU001|https://github.com/migueltovarb/ISWElectiva110202-14/issues/1 |
+|HU001|[Registro de Usuario](https://github.com/migueltovarb/ISWElectiva110202-14/issues/1) |
 
 | ID |NOMBRE|
 |----|------|
