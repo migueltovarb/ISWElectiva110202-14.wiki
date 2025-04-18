@@ -1,3 +1,5 @@
+## 1. Usabilidad
+
 | ID  | RNF001 | LATENCIA | Usabilidad | VERSION | 1.0 |
 |-----|---|---------|-----------|---------|-----|
 | **FUENTE** | **ESTÍMULO** | **ARTEFACTO** | **AMBIENTE** |
@@ -5,7 +7,10 @@
 | **RESPUESTA** | **MEDIDA DE RESPUESTA** |
 | La interfaz debe ser intuitiva, permitiendo a pacientes, médicos y administradores navegar fácilmente sin necesidad de capacitación extensa. | Los usuarios deben poder completar las tareas principales en un máximo de **3 clics o 5 segundos** y comprender las opciones sin necesidad de asistencia externa en al menos el **90% de los casos**. |
 
+---
 
+
+## 2. Rendimiento
 
 | ID  | RNF002 | LATENCIA | Rendimiento | VERSION | 1.0 |
 |-----|---|---------|-----------|---------|-----|
@@ -30,7 +35,9 @@
 | **RESPUESTA** | **MEDIDA DE RESPUESTA** |
 | El sistema debe ser capaz de manejar múltiples usuarios concurrentes sin afectar el rendimiento. | El sistema debe soportar al menos **100 usuarios concurrentes** manteniendo un tiempo de respuesta **inferior a 3 segundos** en el **95% de los casos**. |
 
+---
 
+## 3. Seguridad
 
 | ID  | RNF005 | LATENCIA | Seguridad | VERSION | 1.0 |
 |-----|----|---------|-----------|---------|-----|
@@ -39,7 +46,10 @@
 | **RESPUESTA** | **MEDIDA DE RESPUESTA** |
 | El sistema debe implementar controles de acceso estrictos para garantizar que los usuarios solo accedan a la información y funcionalidades que les corresponden. | El **100% de los accesos** a datos sensibles deben estar restringidos por roles y permisos, con un tiempo de verificación de acceso **inferior a 2 segundos**. |
 
+---
 
+
+## 4. Portabilidad
 
 | ID  | RNF006 | LATENCIA | Portabilidad | VERSION | 1.0 |
 |-----|----|---------|-----------|---------|-----|
@@ -48,7 +58,10 @@
 | **RESPUESTA** | **MEDIDA DE RESPUESTA** |
 | El sistema debe ser compatible con los principales navegadores web. | El sistema debe ser funcional en **100% de las versiones estables** de Chrome, Firefox, Safari y Edge, con una tasa de fallos inferior al **2%**. |
 
+---
 
+
+## 5. Fiabilidad
 
 | ID  | RNF007 | LATENCIA | Fiabilidad | VERSION | 1.0 |
 |-----|----|---------|-----------|---------|-----|
@@ -57,7 +70,10 @@
 | **RESPUESTA** | **MEDIDA DE RESPUESTA** |
 | El sistema debe tener un tiempo de actividad del 99.9% para garantizar su disponibilidad. | La disponibilidad del sistema debe ser de **99.9% anual**, con tiempos de inactividad programados no mayores a **5 horas por año**. |
 
+---
 
+
+## 6. Interoperabilidad
   
 | ID  | RNF008 | LATENCIA | interoperabilidad | VERSION | 1.0 |
 |-----|----|---------|-----------|---------|-----|
@@ -66,4 +82,4 @@
 | **RESPUESTA** | **MEDIDA DE RESPUESTA** |
 | Los datos deben ser intercambiables en formatos estándar (como JSON o XML) para facilitar la interoperabilidad. | El **100% de los datos intercambiados** deben cumplir con los formatos **JSON o XML**, asegurando compatibilidad con sistemas de terceros sin necesidad de conversión manual. |
 
-
+---
