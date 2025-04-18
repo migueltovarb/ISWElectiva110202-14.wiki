@@ -1,40 +1,64 @@
-1. Objetivos De Negocio.
+## 1. Objetivos de Negocio
 
-Mejorar la Satisfacción del Paciente Facilitar la programación de citas en línea, permitiendo a los pacientes elegir horarios que se adapten a sus necesidades. Enviar recordatorios automáticos a los pacientes para reducir el número de ausencias y mejorar la experiencia general.
+**Mejorar la Satisfacción del Paciente**  
+- Facilitar la programación de citas en línea, permitiendo a los pacientes elegir horarios que se adapten a sus necesidades.  
+- Enviar recordatorios automáticos a los pacientes para reducir el número de ausencias y mejorar la experiencia general.
 
-Optimizar la Eficiencia Operativa Automatizar la gestión de citas, lo que permite al personal administrativo dedicar más tiempo a otras tareas críticas. Integrar el sistema con otras herramientas de gestión, como la facturación y el almacenamiento de registros médicos, para un flujo de trabajo más fluido. Reducir las Ausencias a Citas
+**Optimizar la Eficiencia Operativa**  
+- Automatizar la gestión de citas, lo que permite al personal administrativo dedicar más tiempo a otras tareas críticas.  
+- Integrar el sistema con herramientas como facturación y almacenamiento de registros médicos, para un flujo de trabajo más fluido.
 
-Implementar recordatorios y notificaciones automáticas para asegurar que los pacientes recuerden sus citas. Ofrecer opciones de reprogramación fáciles para aquellos que no puedan asistir, lo que puede ayudar a llenar espacios vacíos en la agenda. Aumentar la Retención de Pacientes
+**Reducir las Ausencias a Citas**  
+- Implementar recordatorios y notificaciones automáticas para asegurar que los pacientes recuerden sus citas.  
+- Ofrecer opciones de reprogramación fáciles para llenar espacios vacíos en la agenda.
 
-Proporcionar un servicio al cliente excepcional a través de un sistema fácil de usar, lo que fomenta la lealtad del paciente. Realizar seguimientos post-cita para asegurar que los pacientes estén satisfechos con su atención y para recordarles futuras citas. Facilitar la Gestión del Tiempo de los Médicos
+**Aumentar la Retención de Pacientes**  
+- Proporcionar un sistema fácil de usar que fomente la lealtad del paciente.  
+- Realizar seguimientos post-cita para asegurar la satisfacción y recordar futuras citas.
 
-Permitir a los médicos ver su agenda en tiempo real. Minimizar el tiempo de espera de los pacientes al optimizar la programación de citas y gestionar las cancelaciones de manera efectiva. Mejorar el Flujo de Ingresos
+**Facilitar la Gestión del Tiempo de los Médicos**  
+- Permitir a los médicos ver su agenda en tiempo real.  
+- Minimizar el tiempo de espera de los pacientes mediante programación optimizada y gestión de cancelaciones.
 
-Aumentar la cantidad de citas programadas y realizadas, lo que se traduce en mayores ingresos para la clínica.
+**Mejorar el Flujo de Ingresos**  
+- Aumentar la cantidad de citas programadas y realizadas para generar mayores ingresos a la clínica.
 
+---
 
+## 2. Restricciones de Negocio
 
+**Limitaciones en Recursos Humanos y Financieros**  
+- Escasez de personal capacitado para implementar y gestionar el sistema de citas.  
+- Presupuesto limitado para adquisición de tecnología y capacitación del personal.
 
+**Cumplimiento de Regulaciones**  
+- Necesidad de cumplir con normativas del sector salud para la gestión de citas e información.  
+- Requisitos de auditoría y documentación que aumentan la carga administrativa.
 
-2. Restricciones De Negocio 
+**Resistencia al Cambio**  
+- Dificultades para convencer al personal y pacientes de adoptar un nuevo sistema.  
+- Preferencia por métodos tradicionales más familiares.
 
-Limitaciones en Recursos Humanos y Financieros: Escasez de personal capacitado para implementar y gestionar el sistema de citas. Presupuesto limitado que puede restringir la adquisición de tecnología adecuada o la capacitación del personal.
+**Gestión de la Demanda**  
+- Retos para equilibrar la oferta y la demanda, especialmente en alta afluencia.  
+- Ajustes necesarios en los horarios de atención para minimizar tiempos de espera.
 
-Cumplimiento de Regulaciones: Necesidad de adherirse a normativas del sector salud que pueden afectar la forma en que se gestionan las citas y la información de los pacientes. Requisitos de auditoría y documentación que pueden aumentar la carga administrativa.
+**Optimización de Horarios de Atención**  
+- Limitada flexibilidad en horarios de atención puede afectar la satisfacción del paciente.  
+- Dificultades para coordinar citas con la disponibilidad del personal y recursos.
 
-Resistencia al Cambio Dificultades para convencer al personal y a los pacientes de adoptar un nuevo sistema de gestión de citas. Preferencia por métodos tradicionales que pueden ser más familiares para el personal y los pacientes.
+---
 
-Gestión de la Demanda Desafíos para equilibrar la oferta y la demanda de citas, especialmente en momentos de alta afluencia. Necesidad de ajustar los horarios de atención para maximizar la eficiencia y minimizar los tiempos de espera.
+## 3. Restricciones Tecnológicas
 
-Optimización de Horarios de Atención Limitaciones en la flexibilidad de los horarios de atención que pueden afectar la satisfacción del cliente. Dificultades para coordinar las citas con la disponibilidad del personal y los recursos necesarios para atender a los pacientes.
+**Capacitación del Personal**  
+- Necesidad de formación adecuada para personal médico y administrativo.  
+- Resistencia al cambio debido al apego a métodos tradicionales.
 
+**Costos de Implementación y Mantenimiento**  
+- Inversión inicial para adquirir y personalizar el sistema.  
+- Costos continuos de mantenimiento y actualización que pueden representar una carga.
 
-3. Restricciones Tecnológicas
-
-Capacitación del Personal Necesidad de formación adecuada para el personal médico y administrativo en el uso del nuevo sistema. Resistencia al cambio por parte del personal que puede preferir métodos tradicionales de gestión de citas.
-
-Costos de Implementación y Mantenimiento Inversión inicial significativa para la adquisición y personalización del sistema. Costos continuos de mantenimiento y actualización del software que pueden ser difíciles de gestionar.
-
-Limitaciones de Funcionalidad Posibilidad de que el sistema no ofrezca todas las características deseadas. Dificultades para escalar el sistema a medida que la clínica crece o cambia sus necesidades.
-
-
+**Limitaciones de Funcionalidad**  
+- El sistema podría no cubrir todas las características deseadas.  
+- Dificultades para escalar el sistema según el crecimiento o cambio de necesidades de la clínica.
