@@ -1,3 +1,5 @@
+## Historias De Usuario
+
 | ID |NOMBRE|
 |----|------|
 |HU001|[Registro de Paciente](https://github.com/migueltovarb/ISWElectiva110202-14/issues/1) |
@@ -109,3 +111,5 @@
 | ID |NOMBRE|
 |----|------|
 |HU028| [Generación de Reportes de Citas Canceladas](https://github.com/migueltovarb/ISWElectiva110202-14/issues/33)|
+
+---
