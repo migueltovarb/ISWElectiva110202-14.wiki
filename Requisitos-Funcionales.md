@@ -20,7 +20,7 @@
 
 | ID |NOMBRE|
 |----|------|
-|HU006| [Creación de Cuentas de Médicos]https://github.com/migueltovarb/ISWElectiva110202-14/issues/6)|
+|HU006| [Creación de Cuentas de Médicos](https://github.com/migueltovarb/ISWElectiva110202-14/issues/6)|
 
 | ID |NOMBRE|
 |----|------|
