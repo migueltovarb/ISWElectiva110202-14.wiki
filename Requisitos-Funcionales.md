@@ -4,7 +4,7 @@
 
 | ID |NOMBRE|
 |----|------|
-|HU002|[Validación de Datos] (https://github.com/migueltovarb/ISWElectiva110202-14/issues/2) |
+|HU002|[Validación de Datos](https://github.com/migueltovarb/ISWElectiva110202-14/issues/2) |
 
 | ID |NOMBRE|
 |----|------|
