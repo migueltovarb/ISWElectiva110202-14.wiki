@@ -1,4 +1,4 @@
-Objetivos De Negocio.
+1. Objetivos De Negocio.
 
 Mejorar la Satisfacción del Paciente Facilitar la programación de citas en línea, permitiendo a los pacientes elegir horarios que se adapten a sus necesidades. Enviar recordatorios automáticos a los pacientes para reducir el número de ausencias y mejorar la experiencia general.
 
@@ -16,7 +16,7 @@ Aumentar la cantidad de citas programadas y realizadas, lo que se traduce en may
 
 
 
-Restricciones De Negocio 
+2. Restricciones De Negocio 
 
 Limitaciones en Recursos Humanos y Financieros: Escasez de personal capacitado para implementar y gestionar el sistema de citas. Presupuesto limitado que puede restringir la adquisición de tecnología adecuada o la capacitación del personal.
 
@@ -27,5 +27,14 @@ Resistencia al Cambio Dificultades para convencer al personal y a los pacientes 
 Gestión de la Demanda Desafíos para equilibrar la oferta y la demanda de citas, especialmente en momentos de alta afluencia. Necesidad de ajustar los horarios de atención para maximizar la eficiencia y minimizar los tiempos de espera.
 
 Optimización de Horarios de Atención Limitaciones en la flexibilidad de los horarios de atención que pueden afectar la satisfacción del cliente. Dificultades para coordinar las citas con la disponibilidad del personal y los recursos necesarios para atender a los pacientes.
+
+
+3. Restricciones Tecnológicas
+
+Capacitación del Personal Necesidad de formación adecuada para el personal médico y administrativo en el uso del nuevo sistema. Resistencia al cambio por parte del personal que puede preferir métodos tradicionales de gestión de citas.
+
+Costos de Implementación y Mantenimiento Inversión inicial significativa para la adquisición y personalización del sistema. Costos continuos de mantenimiento y actualización del software que pueden ser difíciles de gestionar.
+
+Limitaciones de Funcionalidad Posibilidad de que el sistema no ofrezca todas las características deseadas. Dificultades para escalar el sistema a medida que la clínica crece o cambia sus necesidades.
 
 
