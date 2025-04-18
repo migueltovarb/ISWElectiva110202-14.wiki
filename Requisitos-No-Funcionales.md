@@ -1,7 +1,9 @@
 **1. Usabilidad**
+
 •	Interfaz Intuitiva: El sistema debe tener una interfaz de usuario amigable y fácil de navegar para pacientes, médicos y administradores.
 
 2. Rendimiento
+
 •	Tiempo de Respuesta: El sistema debe responder a las solicitudes de los usuarios en menos de 3 segundos en condiciones normales de carga.
 •	Escalabilidad: El sistema debe ser capaz de manejar un aumento en el número de usuarios y citas sin degradar el rendimiento.
 •	Carga Concurrente: El sistema debe soportar al menos 100 usuarios concurrentes sin afectar el rendimiento.
