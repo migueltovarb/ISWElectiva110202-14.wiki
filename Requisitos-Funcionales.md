@@ -1,6 +1,7 @@
 | ID |NOMBRE|
 |----|------|
 |HU001|[Registro de Paciente](https://github.com/migueltovarb/ISWElectiva110202-14/issues/1) |
+
 | ID |NOMBRE|
 |----|------|
 |HU002|[Validación de Datos](https://github.com/migueltovarb/ISWElectiva110202-14/issues/2) |
