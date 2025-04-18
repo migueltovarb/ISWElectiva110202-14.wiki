@@ -14,7 +14,9 @@ Aumentar la cantidad de citas programadas y realizadas, lo que se traduce en may
 
 
 
-Restricciones de Negocio 
+
+
+Restricciones De Negocio 
 
 Limitaciones en Recursos Humanos y Financieros: Escasez de personal capacitado para implementar y gestionar el sistema de citas. Presupuesto limitado que puede restringir la adquisición de tecnología adecuada o la capacitación del personal.
 
