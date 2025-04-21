@@ -1,5 +1,5 @@
 # _**Vista de contexto**_
-![image](https://github.com/user-attachments/assets/d3063703-be57-41af-9248-da0cceb3a216)
+![image](https://github.com/user-attachments/assets/f89c2372-b2d5-4812-b09d-9648b4d7c025)
 
 # _**Vista de desarrollo**_
 ![Vista de desarrollo](https://github.com/user-attachments/assets/8d42734f-fa4e-4fc5-94d0-36f90f2956e8)
